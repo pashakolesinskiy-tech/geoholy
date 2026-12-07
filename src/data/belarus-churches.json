@@ -1,0 +1,348 @@
+[
+  {
+    "id": "by-minsk-bethlehem",
+    "name": "Церковь ЕХБ «Вифлеем»",
+    "nameEn": "Bethlehem Baptist Church",
+    "city": "Минск",
+    "address": "Минск, ул. Горецкого, 93",
+    "website": "https://bethlehem.by",
+    "lat": 53.8921131,
+    "lon": 27.4351912
+  },
+  {
+    "id": "by-minsk-golgotha",
+    "name": "Церковь ЕХБ «Голгофа»",
+    "nameEn": "Golgotha Baptist Church",
+    "city": "Минск",
+    "address": "Минск, 1-й Путепроводный пер., 17",
+    "lat": 53.9230502,
+    "lon": 27.4994178
+  },
+  {
+    "id": "by-minsk-light",
+    "name": "Церковь ЕХБ «Свет Евангелия»",
+    "nameEn": "Light of the Gospel Baptist Church",
+    "city": "Минск",
+    "address": "Минск, ул. Яна Райниса, 6",
+    "lat": 53.8733629,
+    "lon": 27.6113035
+  },
+  {
+    "id": "by-minsk-ascension",
+    "name": "Церковь ЕХБ «Вознесение»",
+    "nameEn": "Ascension Baptist Church",
+    "city": "Минск",
+    "address": "Минск, ул. Чайковского, 39",
+    "lat": 53.936502,
+    "lon": 27.6203796
+  },
+  {
+    "id": "by-minsk-nativity",
+    "name": "Церковь ЕХБ «Рождество Христово»",
+    "nameEn": "Nativity of Christ Baptist Church",
+    "city": "Минск",
+    "address": "Минск, ул. Кольцова, 127",
+    "lat": 53.9511551,
+    "lon": 27.5901688
+  },
+  {
+    "id": "by-minsk-awakening",
+    "name": "Церковь ЕХБ «Пробуждение»",
+    "nameEn": "Awakening Baptist Church",
+    "city": "Минск",
+    "address": "Минск, ул. Таёжная, 72А",
+    "lat": 53.8939099,
+    "lon": 27.6523906
+  },
+  {
+    "id": "by-brest-vulka",
+    "name": "Церковь ЕХБ на Вульке",
+    "nameEn": "Vulka Baptist Church",
+    "city": "Брест",
+    "address": "Брест, ул. Подгородская, 120/1",
+    "lat": 52.0681361,
+    "lon": 23.7127726
+  },
+  {
+    "id": "by-brest-bible",
+    "name": "Библейская церковь ЕХБ",
+    "nameEn": "Bible Baptist Church",
+    "city": "Брест",
+    "address": "Брест, ул. Наганова, 10",
+    "website": "https://biblechurch.by",
+    "lat": 52.0918198,
+    "lon": 23.6781345
+  },
+  {
+    "id": "by-brest-revival",
+    "name": "Церковь ЕХБ «Возрождение»",
+    "nameEn": "Revival Baptist Church",
+    "city": "Брест",
+    "address": "Брест, ул. Лейтенанта Акимочкина, 11",
+    "lat": 52.1085571,
+    "lon": 23.6545972
+  },
+  {
+    "id": "by-brest-pure-heart",
+    "name": "Церковь ЕХБ «Чистое сердце»",
+    "nameEn": "Pure Heart Baptist Church",
+    "city": "Брест",
+    "address": "Брест, 2-я Заводская ул., 6А",
+    "lat": 52.1028696,
+    "lon": 23.7463529
+  },
+  {
+    "id": "by-grodno-hope",
+    "name": "Церковь ЕХБ «Надежда»",
+    "nameEn": "Hope Baptist Church",
+    "city": "Гродно",
+    "address": "Гродно, ул. Щорса, 1",
+    "website": "https://hope-church.by",
+    "lat": 53.6802817,
+    "lon": 23.8449559
+  },
+  {
+    "id": "by-grodno-light-world",
+    "name": "Церковь ЕХБ «Свет Мира»",
+    "nameEn": "Light of the World Baptist Church",
+    "city": "Гродно",
+    "address": "Гродно, ул. Ученическая, 15",
+    "lat": 53.7309078,
+    "lon": 23.8209624
+  },
+  {
+    "id": "by-grodno-bethel",
+    "name": "Церковь ЕХБ «Вефиль»",
+    "nameEn": "Bethel Baptist Church",
+    "city": "Гродно",
+    "address": "Гродно, 1-й пер. Ивлиева, 4",
+    "lat": 53.6928158,
+    "lon": 23.8151432
+  },
+  {
+    "id": "by-gomel-central",
+    "name": "Гомельская центральная церковь ЕХБ",
+    "nameEn": "Gomel Central Baptist Church",
+    "city": "Гомель",
+    "address": "Гомель, 1-й пер. Николая Островского, 9",
+    "lat": 52.4205239,
+    "lon": 30.9918168
+  },
+  {
+    "id": "by-gomel-hope",
+    "name": "Церковь ЕХБ «Надежда»",
+    "nameEn": "Hope Baptist Church",
+    "city": "Гомель",
+    "address": "Гомель, ул. Любенская, 88А",
+    "lat": 52.4238936,
+    "lon": 31.0131698
+  },
+  {
+    "id": "by-vitebsk-gospel-house",
+    "name": "Церковь ЕХБ «Дом Евангелия»",
+    "nameEn": "House of the Gospel Baptist Church",
+    "city": "Витебск",
+    "address": "Витебск, ул. 3-я Линия, 37",
+    "lat": 55.2124292,
+    "lon": 30.2000214
+  },
+  {
+    "id": "by-vitebsk-hope",
+    "name": "Церковь ЕХБ «Надежда»",
+    "nameEn": "Hope Baptist Church",
+    "city": "Витебск",
+    "address": "Витебск, ул. Зеленогурская, 22",
+    "lat": 55.1631201,
+    "lon": 30.184019
+  },
+  {
+    "id": "by-mogilev-bethany",
+    "name": "Церковь ЕХБ «Вифания»",
+    "nameEn": "Bethany Baptist Church",
+    "city": "Могилёв",
+    "address": "Могилёв, ул. Лазаренко, 5",
+    "lat": 53.8983535,
+    "lon": 30.3309993
+  },
+  {
+    "id": "by-mogilev-revival",
+    "name": "Церковь ЕХБ «Возрождение»",
+    "nameEn": "Revival Baptist Church",
+    "city": "Могилёв",
+    "address": "Могилёв, ул. Стасова, 6",
+    "lat": 53.926994,
+    "lon": 30.348147
+  },
+  {
+    "id": "by-mogilev-peace",
+    "name": "Церковь ЕХБ «Мир Вам»",
+    "nameEn": "Peace to You Baptist Church",
+    "city": "Могилёв",
+    "address": "Могилёв, ул. Бориса Бирули, 27А",
+    "lat": 53.9090245,
+    "lon": 30.3429838
+  },
+  {
+    "id": "by-ushachi-salvation",
+    "name": "Церковь ЕХБ «Спасение»",
+    "nameEn": "Salvation Baptist Church",
+    "city": "Ушачи",
+    "address": "г. п. Ушачи, ул. Комсомольская, 26",
+    "lat": 55.1760472,
+    "lon": 28.6167862
+  },
+  {
+    "id": "by-baranovichi-light",
+    "name": "Церковь ЕХБ «Свет Евангелия»",
+    "nameEn": "Light of the Gospel Baptist Church",
+    "city": "Барановичи",
+    "address": "Барановичи, ул. Грунтовая, 54",
+    "lat": 53.128151,
+    "lon": 26.0619889
+  },
+  {
+    "id": "by-baranovichi-art",
+    "name": "Дом молитвы ЕХБ",
+    "nameEn": "Baptist Prayer House",
+    "city": "Барановичи",
+    "address": "Барановичи, 1-й Артиллерийский пер., 10",
+    "lat": 53.1290063,
+    "lon": 26.0497697
+  },
+  {
+    "id": "by-pinsk-central",
+    "name": "Пинская церковь ЕХБ",
+    "nameEn": "Pinsk Baptist Church",
+    "city": "Пинск",
+    "address": "Пинск, ул. Мопровская, 27",
+    "website": "https://baptistchurch.by",
+    "lat": 52.1198514,
+    "lon": 26.1052367
+  },
+  {
+    "id": "by-bobruisk-grace",
+    "name": "Церковь ЕХБ «Церковь Благодати Господней»",
+    "nameEn": "Grace of the Lord Baptist Church",
+    "city": "Бобруйск",
+    "address": "Бобруйск, ул. МОПРа, 55А",
+    "lat": 53.1191436,
+    "lon": 29.2201292
+  },
+  {
+    "id": "by-bobruisk-havens",
+    "name": "Церковь ЕХБ «Тихие пристани»",
+    "nameEn": "Quiet Havens Baptist Church",
+    "city": "Бобруйск",
+    "address": "Бобруйск, ул. Октябрьская, 223/2",
+    "lat": 53.1535659,
+    "lon": 29.2304501
+  },
+  {
+    "id": "by-borisov-bible",
+    "name": "Библейская церковь ЕХБ",
+    "nameEn": "Borisov Bible Baptist Church",
+    "city": "Борисов",
+    "address": "Борисов, ул. 30 лет ВЛКСМ, 29А",
+    "lat": 54.2260047,
+    "lon": 28.5234802
+  },
+  {
+    "id": "by-mozyr-open-sky",
+    "name": "Церковь ЕХБ «Открытое небо»",
+    "nameEn": "Open Sky Baptist Church",
+    "city": "Мозырь",
+    "address": "Мозырь, ул. Нагорная, 3",
+    "lat": 52.0510853,
+    "lon": 29.2576281
+  },
+  {
+    "id": "by-lida-baptist",
+    "name": "Церковь ЕХБ г. Лида",
+    "nameEn": "Lida Baptist Church",
+    "city": "Лида",
+    "address": "Лида, ул. Колхозная, 8",
+    "lat": 53.9148945,
+    "lon": 25.2843775
+  },
+  {
+    "id": "by-soligorsk-baptist",
+    "name": "Церковь ЕХБ г. Солигорск",
+    "nameEn": "Soligorsk Baptist Church",
+    "city": "Солигорск",
+    "address": "Солигорск, ул. Спортивная, 32",
+    "lat": 52.7929157,
+    "lon": 27.5277649
+  },
+  {
+    "id": "by-novopolotsk-grace",
+    "name": "Новополоцкая «Церковь Благодати» ЕХБ",
+    "nameEn": "Novopolotsk Grace Baptist Church",
+    "city": "Новополоцк",
+    "address": "Новополоцк, ул. Большая Радужная, 14А",
+    "lat": 55.5348855,
+    "lon": 28.64519
+  },
+  {
+    "id": "by-polotsk-first",
+    "name": "Первая Полоцкая церковь ЕХБ",
+    "nameEn": "First Polotsk Baptist Church",
+    "city": "Полоцк",
+    "address": "Полоцк, Ленинградский проезд, 15",
+    "lat": 55.491295,
+    "lon": 28.788128
+  },
+  {
+    "id": "by-polotsk-piety",
+    "name": "Церковь ЕХБ «Благочестие»",
+    "nameEn": "Piety Baptist Church",
+    "city": "Полоцк",
+    "address": "Полоцк, 2-й Ветринский пер., 8А",
+    "lat": 55.4739827,
+    "lon": 28.7686379
+  },
+  {
+    "id": "by-orsha-baptist",
+    "name": "Оршанская церковь ЕХБ",
+    "nameEn": "Orsha Baptist Church",
+    "city": "Орша",
+    "address": "Орша, 3-й пер. Жан-Поля Марата, 53",
+    "lat": 54.5205184,
+    "lon": 30.4450386
+  },
+  {
+    "id": "by-orsha-love",
+    "name": "Церковь ОЕХБ «Любовь Христа»",
+    "nameEn": "Love of Christ Baptist Church",
+    "city": "Орша",
+    "address": "Орша, ул. Чугуночная, 61",
+    "lat": 54.5280669,
+    "lon": 30.3773233
+  },
+  {
+    "id": "by-molodechno-baptist",
+    "name": "Церковь ЕХБ г. Молодечно",
+    "nameEn": "Molodechno Baptist Church",
+    "city": "Молодечно",
+    "address": "Молодечно, 1-й пер. Чехова, 9",
+    "lat": 54.3163333,
+    "lon": 26.8738525
+  },
+  {
+    "id": "by-kobrin-baptist",
+    "name": "Кобринская церковь ЕХБ",
+    "nameEn": "Kobrin Baptist Church",
+    "city": "Кобрин",
+    "address": "Кобрин, ул. Железнодорожная, 23",
+    "lat": 52.2192834,
+    "lon": 24.3556524
+  },
+  {
+    "id": "by-zhlobin-savior",
+    "name": "Церковь ЕХБ «Христа Спасителя»",
+    "nameEn": "Christ the Savior Baptist Church",
+    "city": "Жлобин",
+    "address": "Жлобин, ул. Октябрьская, 56",
+    "lat": 52.8959982,
+    "lon": 30.0287622
+  }
+]
